@@ -155,8 +155,11 @@ google-chrome --version
 # or
 chromium-browser --version
 
-# Test Selenium
-python -c "from selenium import webdriver; from webdriver_manager.chrome import ChromeDriverManager; from selenium.webdriver.chrome.service import Service; driver = webdriver.Chrome(service=Service(ChromeDriverManager().install())); print('Success'); driver.quit()"
+# Test Selenium (quick check)
+python -c "from selenium import webdriver; from webdriver_manager.chrome import ChromeDriverManager; from selenium.webdriver.chrome.service import Service; driver = webdriver.Chrome(service=Service(ChromeDriverManager().install())); print('✅ Success'); driver.quit()"
+
+# For better error handling, use the test script instead:
+# python examples/test_selenium.py
 ```
 
 ### 4. Apify Setup (Optional)

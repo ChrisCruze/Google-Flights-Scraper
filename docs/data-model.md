@@ -8,6 +8,8 @@ This document defines the data structures, schemas, and parsing strategies for f
 
 Represents the input parameters for a flight search.
 
+*Note: The following uses pseudo-code notation to illustrate the data structure. See the implementation section for actual Python class definitions with proper type hints.*
+
 ```python
 SearchQuery {
     # Origin

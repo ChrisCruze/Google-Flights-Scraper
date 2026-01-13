@@ -181,10 +181,12 @@ Parsing challenges lead to errors:
 - Missing or optional fields
 - Ambiguous information (which price applies to what)
 
-**Expected accuracy**:
+**Expected accuracy** (theoretical estimates based on typical scraping challenges):
 - Critical fields (price, times, airports): 98-99%
 - Secondary fields (terminals, amenities): 85-95%
 - Optional fields (baggage, seat info): 70-80%
+
+*Note: These are estimates based on common web scraping reliability patterns. Actual accuracy depends on implementation quality, UI stability, and data validation rigor.*
 
 ---
 
