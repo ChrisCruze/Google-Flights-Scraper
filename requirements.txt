@@ -1,0 +1,2 @@
+# Dependencies added only when needed by main.py
+# Starting empty - add packages as they are actually used
